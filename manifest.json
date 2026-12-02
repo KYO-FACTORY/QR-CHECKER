@@ -1,0 +1,27 @@
+{
+  "name": "2点照合チェック",
+  "short_name": "照合チェック",
+  "description": "仮荷札と検査証の2点照合バーコード・QRリーダー",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#111418",
+  "theme_color": "#111418",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%230d47a1'/%3E%3Crect%20x='72'%20y='110'%20width='150'%20height='150'%20rx='16'%20fill='%23fff'/%3E%3Crect%20x='290'%20y='110'%20width='150'%20height='150'%20rx='16'%20fill='%23fff'/%3E%3Crect%20x='104'%20y='142'%20width='86'%20height='86'%20fill='%230d47a1'/%3E%3Crect%20x='322'%20y='142'%20width='86'%20height='86'%20fill='%230d47a1'/%3E%3Cpath%20d='M150%20350%20L220%20420%20L360%20280'%20stroke='%234cff7a'%20stroke-width='44'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%230d47a1'/%3E%3Crect%20x='72'%20y='110'%20width='150'%20height='150'%20rx='16'%20fill='%23fff'/%3E%3Crect%20x='290'%20y='110'%20width='150'%20height='150'%20rx='16'%20fill='%23fff'/%3E%3Crect%20x='104'%20y='142'%20width='86'%20height='86'%20fill='%230d47a1'/%3E%3Crect%20x='322'%20y='142'%20width='86'%20height='86'%20fill='%230d47a1'/%3E%3Cpath%20d='M150%20350%20L220%20420%20L360%20280'%20stroke='%234cff7a'%20stroke-width='44'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
