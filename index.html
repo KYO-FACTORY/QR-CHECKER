@@ -426,8 +426,12 @@ async function requestWakeLock(){
 /* ---------- CSV ---------- */
 function buildCSV(){
   const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
-  const lines = [['照合日時','1つ目_仮荷札','2つ目_検査証','判定結果'].map(q).join(',')];
-  loadLog().forEach(r => lines.push([r.ts, r.code1, r.code2, r.result].map(q).join(',')));
+  const lines = [['照合日時','1つ目_仮荷札','2つ目_検査証','判定結果','Excel照合式'].map(q).join(',')];
+  // E列：Excelで開いたときにB列とC列を比べ直す式（行番号はヘッダーが1行目なので i+2）
+  loadLog().forEach((r, i) => {
+    const row = i + 2;
+    lines.push([r.ts, r.code1, r.code2, r.result, `=IF(EXACT(B${row},C${row}),"OK","NG")`].map(q).join(','));
+  });
   return '﻿' + lines.join('\r\n') + '\r\n';
 }
 function csvFileName(){ const d = new Date(); return `check_log_${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}_${pad(d.getHours())}${pad(d.getMinutes())}.csv`; }
