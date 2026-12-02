@@ -1,6 +1,6 @@
 /* 2点照合チェック Service Worker
    アプリを更新したら CACHE_NAME の末尾を v2, v3... と上げてください */
-const CACHE_NAME = 'qr-check-v2';
+const CACHE_NAME = 'qr-check-v3';
 const ZXING_URL = 'https://unpkg.com/@zxing/library@0.21.3/umd/index.min.js';
 const LOCAL_ASSETS = ['./', './index.html', './manifest.json'];
 
